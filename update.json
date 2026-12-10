@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "0.3.1",
-  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-launcher-0.3.1.apk",
-  "notes": "Ровные кружки цветов. Обслуживание: «Заменено сегодня», свечи, салонный фильтр, свои напоминания. Заправки и поездки можно удалять, видны все поездки. Сумма заправки по прошлой цене. Подсказка на экране «Двигатель». «Настройки» нельзя случайно убрать из панели."
+  "versionCode": 8,
+  "versionName": "0.3.2",
+  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-launcher-0.3.2.apk",
+  "notes": "Ваше имя и модель машины на заставке (Настройки → Обо мне). 17 цветов акцента и любой свой цвет."
 }
