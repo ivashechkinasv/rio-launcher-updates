@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "0.2.0",
-  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-launcher-0.2.0.apk",
-  "notes": "Иконки в едином стиле, порядок экранов в настройках, звук заставки, исправлены отступы в виджетах"
+  "versionCode": 6,
+  "versionName": "0.3.0",
+  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-launcher-0.3.0.apk",
+  "notes": "Исправления: громкость, ошибки Check Engine, сохранение поездок, плавность. Новое: предупреждения OBD, скорость из OBD, резервная копия, места по адресу и из поездок, напоминание об обновлениях, определение заправки, «Моя волна» в фоне"
 }
