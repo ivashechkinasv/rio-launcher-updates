@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "0.3.0",
-  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-launcher-0.3.0.apk",
-  "notes": "Исправления: громкость, ошибки Check Engine, сохранение поездок, плавность. Новое: предупреждения OBD, скорость из OBD, резервная копия, места по адресу и из поездок, напоминание об обновлениях, определение заправки, «Моя волна» в фоне"
+  "versionCode": 7,
+  "versionName": "0.3.1",
+  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-launcher-0.3.1.apk",
+  "notes": "Ровные кружки цветов. Обслуживание: «Заменено сегодня», свечи, салонный фильтр, свои напоминания. Заправки и поездки можно удалять, видны все поездки. Сумма заправки по прошлой цене. Подсказка на экране «Двигатель». «Настройки» нельзя случайно убрать из панели."
 }
