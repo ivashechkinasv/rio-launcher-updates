@@ -1,0 +1,6 @@
+{
+  "versionCode": 3,
+  "versionName": "0.1.2",
+  "apk": "https://github.com/ivashechkinasv/rio-launcher-updates/releases/download/v0.1.2/rio-launcher-0.1.2.apk",
+  "notes": "Обновления теперь приходят автоматически: Настройки → Обновления → «Проверить»"
+}
