@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "0.1.2",
-  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-launcher-0.1.2.apk",
-  "notes": "Обновления теперь приходят автоматически: Настройки → Обновления → «Проверить»"
+  "versionCode": 4,
+  "versionName": "0.1.3",
+  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-launcher-0.1.3.apk",
+  "notes": "Исправлено: адрес обновлений больше не пропадает"
 }
