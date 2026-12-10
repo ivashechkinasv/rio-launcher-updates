@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "0.3.2",
-  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-launcher-0.3.2.apk",
-  "notes": "Ваше имя и модель машины на заставке (Настройки → Обо мне). 17 цветов акцента и любой свой цвет."
+  "versionCode": 9,
+  "versionName": "0.3.3",
+  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-launcher-0.3.3.apk",
+  "notes": "Убраны лишние точки на кнопках мест. Выбор значка для каждого места: 52 значка из библиотеки Lucide (нажмите на значок места в настройках)."
 }
