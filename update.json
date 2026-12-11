@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "0.4.5",
-  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-launcher-0.4.5.apk",
-  "notes": "Пробег по датчику скорости машины (OBD), самокалибровка при сверке, напоминание раз в месяц, пробег на экране часов и виджет «Одометр»"
+  "versionCode": 16,
+  "versionName": "0.4.6",
+  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-launcher-0.4.6.apk",
+  "notes": "Двигатель: Check Engine в реальном времени, коррекция топлива, время работы и прогрева, «Все датчики». Подсказки Навигатора в верхней панели: следующий поворот и сколько осталось"
 }
