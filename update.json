@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "0.4.2",
-  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-launcher-0.4.2.apk",
-  "notes": "Выбор виджета сеткой с иконками; мини-плеер всегда на месте; точки экранов наверху; все значки интерфейса из Lucide"
+  "versionCode": 13,
+  "versionName": "0.4.3",
+  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-launcher-0.4.3.apk",
+  "notes": "Карта Яндекса под треком поездки (Настройки → Карта в поездках → ключ Static API)"
 }
