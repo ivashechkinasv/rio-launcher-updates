@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "0.4.4",
-  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-launcher-0.4.4.apk",
-  "notes": "Обслуживание: дата последней замены и интервал по времени — что наступит раньше; подсказка сверить пробег"
+  "versionCode": 15,
+  "versionName": "0.4.5",
+  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-launcher-0.4.5.apk",
+  "notes": "Пробег по датчику скорости машины (OBD), самокалибровка при сверке, напоминание раз в месяц, пробег на экране часов и виджет «Одометр»"
 }
