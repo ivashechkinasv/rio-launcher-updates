@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "0.4.0",
-  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-launcher-0.4.0.apk",
-  "notes": "Виджеты на выбор и живые данные; карта под треком поездки, текущая поездка видна сразу; расход и остаток топлива по OBD; исправлен «снег» на экране оборотов; музыка после включения без открытия плеера; «Моя волна» без перехода; кнопка «назад» в мини-плеере; колёса и дорога в движении; навигатор в окне (эксперимент)"
+  "versionCode": 11,
+  "versionName": "0.4.1",
+  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-launcher-0.4.1.apk",
+  "notes": "Кнопка ⋯ в углу каждого виджета: заменить или убрать"
 }
