@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "0.4.7",
-  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-launcher-0.4.7.apk",
-  "notes": "Карта поездок: OpenStreetMap вместо CARTO, карта Яндекса и для текущей поездки. Стрелка манёвра Навигатора в верхней панели. Убран неработающий «Навигатор в окне»"
+  "versionCode": 18,
+  "versionName": "0.4.8",
+  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-launcher-0.4.8.apk",
+  "notes": "Исправлен счётчик топлива OBD (остаток больше 100%). Прогрев до 60° с прогнозом в верхней панели. Плашки на экране часов больше не заходят на машину"
 }
