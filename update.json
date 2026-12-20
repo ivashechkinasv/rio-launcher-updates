@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "0.5.0",
-  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-launcher-0.5.0.apk",
-  "notes": "Настройки разбиты на разделы. «Добавить» в панели открывает список приложений. Сверка расхода с бортовым компьютером. Цветные стрелки Навигатора"
+  "versionCode": 21,
+  "versionName": "0.5.1",
+  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-launcher-0.5.1.apk",
+  "notes": "«Навигатор + лаунчер»: разделение экрана с компактным видом лаунчера. Живая карта Яндекса с пробками на главном экране и время до мест с учётом пробок (нужен ключ JavaScript API)"
 }
