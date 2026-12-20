@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "0.5.1",
-  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-launcher-0.5.1.apk",
-  "notes": "«Навигатор + лаунчер»: разделение экрана с компактным видом лаунчера. Живая карта Яндекса с пробками на главном экране и время до мест с учётом пробок (нужен ключ JavaScript API)"
+  "versionCode": 22,
+  "versionName": "0.6.0",
+  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-launcher-0.6.0.apk",
+  "notes": "Новые картинки: машина с фарами, вид сверху, зимняя заставка, погодные иконки. Адреса в поездках, заряд АКБ и генератор, советы про резину и мойку, графики трат на топливо, громкость на экране музыки, итоги недели, снег и дождь на экране часов"
 }
