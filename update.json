@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "0.4.9",
-  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-launcher-0.4.9.apk",
-  "notes": "Стрелка манёвра и плашка навигатора без мигания. «Сверить с приборкой» для запаса хода. Фары на экране часов горят, когда работает двигатель. Цвет бака по уровню, предупреждение о низком топливе"
+  "versionCode": 20,
+  "versionName": "0.5.0",
+  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-launcher-0.5.0.apk",
+  "notes": "Настройки разбиты на разделы. «Добавить» в панели открывает список приложений. Сверка расхода с бортовым компьютером. Цветные стрелки Навигатора"
 }
