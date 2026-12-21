@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "0.6.0",
-  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-launcher-0.6.0.apk",
-  "notes": "Новые картинки: машина с фарами, вид сверху, зимняя заставка, погодные иконки. Адреса в поездках, заряд АКБ и генератор, советы про резину и мойку, графики трат на топливо, громкость на экране музыки, итоги недели, снег и дождь на экране часов"
+  "versionCode": 23,
+  "versionName": "0.6.1",
+  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-launcher-0.6.1.apk",
+  "notes": "Навигатор + лаунчер: Навигатор слева (сторону можно переключить в настройках). Средний расход после заправки — как на приборке, и сверка расхода по нему"
 }
