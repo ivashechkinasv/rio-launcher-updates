@@ -1,6 +1,6 @@
 {
-  "versionCode": 27,
-  "versionName": "0.8.2",
-  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-launcher-0.8.2.apk",
-  "notes": "Новая иконка приложения"
+  "versionCode": 28,
+  "versionName": "0.8.3",
+  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-launcher-0.8.3.apk",
+  "notes": "Живая карта Яндекса: работает с ограничением HTTP Referer и укладывается в 100 запросов в сутки"
 }
