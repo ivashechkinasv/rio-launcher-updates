@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
-  "versionName": "0.6.1",
-  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-launcher-0.6.1.apk",
-  "notes": "Навигатор + лаунчер: Навигатор слева (сторону можно переключить в настройках). Средний расход после заправки — как на приборке, и сверка расхода по нему"
+  "versionCode": 24,
+  "versionName": "0.7.0",
+  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-launcher-0.7.0.apk",
+  "notes": "Исправлено: доливы в расчёте топлива, застывшие датчики при выключенном зажигании, очередь плашек, повтор поиска адресов, двойная заставка. Новое: ночной режим, учёт торможения двигателем и объёма мотора, подсказка на АЗС, крупнее текст"
 }
