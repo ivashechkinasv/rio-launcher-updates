@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
-  "versionName": "0.7.0",
-  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-launcher-0.7.0.apk",
-  "notes": "Исправлено: доливы в расчёте топлива, застывшие датчики при выключенном зажигании, очередь плашек, повтор поиска адресов, двойная заставка. Новое: ночной режим, учёт торможения двигателем и объёма мотора, подсказка на АЗС, крупнее текст"
+  "versionCode": 25,
+  "versionName": "0.8.0",
+  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-launcher-0.8.0.apk",
+  "notes": "Пейзаж за машиной на экране часов: зима и лето, день и ночь. Дневная заставка. Объёмные иконки обслуживания"
 }
