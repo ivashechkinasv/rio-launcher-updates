@@ -1,6 +1,6 @@
 {
-  "versionCode": 29,
-  "versionName": "0.9.0",
-  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-launcher-0.9.0.apk",
-  "notes": "Полосы движения отдельно от стрелки поворота. Машина и карта поездки на весь экран. Понятный статус OBD-адаптера. Значки приложений меньше"
+  "versionCode": 30,
+  "versionName": "0.10.0",
+  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-launcher-0.10.0.apk",
+  "notes": "Защита от подмены GPS: ложные координаты не портят поездки и статистику. Панель рядом с навигатором переделана. Эквалайзер под музыку. Музыка: что дальше, недавние, в плейлист. Машина на весь экран с любого экрана"
 }
