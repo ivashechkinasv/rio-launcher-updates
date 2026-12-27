@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "versionName": "0.2.0",
-  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-phone-0.2.0.apk",
-  "notes": "Приложение обновляется само: сообщит о новой версии, скачает и предложит установить."
+  "versionCode": 3,
+  "versionName": "0.2.1",
+  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-phone-0.2.1.apk",
+  "notes": "Исправлен пустой экран после установки."
 }
