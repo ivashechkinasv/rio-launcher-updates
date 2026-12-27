@@ -1,6 +1,6 @@
 {
-  "versionCode": 32,
-  "versionName": "0.12.0",
-  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-launcher-0.12.0.apk",
-  "notes": "Разделение экрана больше не просит службу в спецвозможностях и переживает перезапуск магнитолы. Музыка при запуске машины: лаунчер ждёт интернет, проверяет, что звук пошёл, просит плеер ещё раз, а зависший перезапускает. В «Данных от плеера» видно, как прошло последнее включение."
+  "versionCode": 33,
+  "versionName": "0.12.1",
+  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-launcher-0.12.1.apk",
+  "notes": "«Моя машина» теперь со значком лаунчера. Убраны «Моя волна» и «В плейлист»: без перехода в Яндекс Музыку они не работали. На главном экране вместо волны — «Не нравится»."
 }
