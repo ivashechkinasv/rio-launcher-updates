@@ -1,6 +1,6 @@
 {
-  "versionCode": 39,
-  "versionName": "0.17.0",
-  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-launcher-0.17.0.apk",
-  "notes": "Три живых женских голоса на выбор и список всех реплик: послушать, выключить лишние. Под обложкой следующий трек и список плеера. Музыка при включении начинается раньше."
+  "versionCode": 40,
+  "versionName": "0.18.0",
+  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-launcher-0.18.0.apk",
+  "notes": "Новые уведомления: крупные и заметные, не сливаются с лаунчером. Всё, что говорит голос, видно и на экране, а с разрешением и поверх Навигатора. По умолчанию голос «Бодрый»."
 }
