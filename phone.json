@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "0.3.0",
-  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-phone-0.3.0.apk",
-  "notes": "Отчёт о проверке машины на вкладке «Уход»: его можно отправить мастеру"
+  "versionCode": 5,
+  "versionName": "0.3.1",
+  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-phone-0.3.1.apk",
+  "notes": "Исправлена карта, на первом экране видно напряжение зарядки"
 }
