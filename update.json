@@ -1,6 +1,6 @@
 {
-  "versionCode": 36,
-  "versionName": "0.14.1",
-  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-launcher-0.14.1.apk",
-  "notes": "Уровень топлива можно выставить по стрелке приборки. Музыка после включения зажигания больше не путается с посторонним звуком. «Диагност» замечает смесь на границе нормы"
+  "versionCode": 37,
+  "versionName": "0.15.0",
+  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-launcher-0.15.0.apk",
+  "notes": "Топливо по стрелке меняется с шагом 1%. Диагностика показывает ход проверки. Новое: «Здоровье машины», сервисная книжка, куда уходит бензин и цена километра."
 }
