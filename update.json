@@ -1,6 +1,6 @@
 {
-  "versionCode": 38,
-  "versionName": "0.16.0",
-  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-launcher-0.16.0.apk",
-  "notes": "Голосовые предупреждения. Адрес с телефона: магнитола сама предложит маршрут. Где бензин лучше: сравнение АЗС. Копии данных магнитолы и телефона друг у друга."
+  "versionCode": 39,
+  "versionName": "0.17.0",
+  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-launcher-0.17.0.apk",
+  "notes": "Три живых женских голоса на выбор и список всех реплик: послушать, выключить лишние. Под обложкой следующий трек и список плеера. Музыка при включении начинается раньше."
 }

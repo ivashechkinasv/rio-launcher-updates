@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "0.5.0",
-  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-phone-0.5.0.apk",
-  "notes": "Адрес в машину из карт, чек по QR-коду, виджет, дальние поездки, когда лучше выезжать, копии на случай поломки."
+  "versionCode": 8,
+  "versionName": "0.6.0",
+  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-phone-0.6.0.apk",
+  "notes": "Виджет крупнее и сам спрашивает машину, нажатие на время обновляет его сразу. Работает при включённом VPN, если телефон это разрешает. Чек убран на второй план."
 }
