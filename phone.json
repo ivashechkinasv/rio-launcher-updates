@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "0.4.0",
-  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-phone-0.4.0.apk",
-  "notes": "Новое: сервисная книжка с фото и PDF, «Бардачок» с размерами и номерами деталей, «Утро перед выездом», сообщение, что машину завели, куда уходит бензин."
+  "versionCode": 7,
+  "versionName": "0.5.0",
+  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-phone-0.5.0.apk",
+  "notes": "Адрес в машину из карт, чек по QR-коду, виджет, дальние поездки, когда лучше выезжать, копии на случай поломки."
 }
