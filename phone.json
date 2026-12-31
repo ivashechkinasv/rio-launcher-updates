@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "0.8.0",
-  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-phone-0.8.0.apk",
-  "notes": "Итоги месяца и года, стиль езды, план трат и шины. Данные появятся после обновления лаунчера до 0.21.0."
+  "versionCode": 11,
+  "versionName": "1.0.0",
+  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-phone-1.0.0.apk",
+  "notes": "«Перед дальней дорогой»: что проверил лаунчер и список с галочками, с которым можно обойти машину. При отправке адреса видно, хватит ли бензина"
 }
