@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "0.7.0",
-  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-phone-0.7.0.apk",
-  "notes": "Напомнить в машине, вечерняя проверка бензина и аккумулятора, ДТП и помощь на дороге: что делать, звонки, точное место, фото."
+  "versionCode": 10,
+  "versionName": "0.8.0",
+  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-phone-0.8.0.apk",
+  "notes": "Итоги месяца и года, стиль езды, план трат и шины. Данные появятся после обновления лаунчера до 0.21.0."
 }

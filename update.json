@@ -1,6 +1,6 @@
 {
-  "versionCode": 42,
-  "versionName": "0.20.0",
-  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-launcher-0.20.0.apk",
-  "notes": "Напоминания с телефона при включении или рядом с местом. Масло считается и по моточасам. Лаунчер сам предложит частые места, их теперь до двенадцати."
+  "versionCode": 43,
+  "versionName": "0.21.0",
+  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-launcher-0.21.0.apk",
+  "notes": "Итоги месяца и года, стиль езды, план трат на три месяца и год, пробег каждого комплекта шин. Проба: до скольких вольт садится аккумулятор под стартером (Диагност → Здоровье → Пуск)."
 }
