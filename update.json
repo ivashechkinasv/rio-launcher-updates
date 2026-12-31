@@ -1,6 +1,6 @@
 {
-  "versionCode": 40,
-  "versionName": "0.18.0",
-  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-launcher-0.18.0.apk",
-  "notes": "Новые уведомления: крупные и заметные, не сливаются с лаунчером. Всё, что говорит голос, видно и на экране, а с разрешением и поверх Навигатора. По умолчанию голос «Бодрый»."
+  "versionCode": 41,
+  "versionName": "0.19.0",
+  "apk": "https://raw.githubusercontent.com/ivashechkinasv/rio-launcher-updates/main/apk/rio-launcher-0.19.0.apk",
+  "notes": "Кнопки «На весь экран» убирают разделение до конца. Панель видит, что Навигатор открыт рядом. Новый экран виджетов: два размера, готовые наборы, состояние машины, траты, поиск рядом"
 }
